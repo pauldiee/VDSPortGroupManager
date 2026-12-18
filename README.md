@@ -204,3 +204,7 @@ This script started life as `Manage-VDSPortGroups.ps1` in a general scripts repo
 ## Author
 
 Paul van Dieen – [hollebollevsan.nl](https://www.hollebollevsan.nl)
+
+## License
+
+MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Paul van Dieen.
